@@ -1,13 +1,13 @@
 services:
   fastapi1:
     build: .
-    image: fastapi-demo
+    image: marmar11/fastapi-demo:1.0
   fastapi2:
     build: .
-    image: fastapi-demo
+    image: marmar11/fastapi-demo:1.0
   fastapi3:
     build: .
-    image: fastapi-demo
+    image: marmar11/fastapi-demo:1.0
   nginx:
     image: nginx:latest
     ports:
